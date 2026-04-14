@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(dir \"C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe\")",
+      "Bash(php --version)",
+      "Bash(composer --version)",
+      "Bash(npm --version)",
+      "Bash(php.exe --version)",
+      "Bash(where php:*)",
+      "Bash(composer.bat --version)",
+      "Bash(where composer:*)",
+      "Bash(mysql --version)",
+      "Bash(composer create-project:*)",
+      "Bash(cmd //c \"composer create-project laravel/laravel C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe_setup --prefer-dist --no-interaction\")",
+      "Bash(ls /c/Users/Leo/Documents/tarea2joe/*.json /c/Users/Leo/Documents/tarea2joe/artisan /c/Users/Leo/Documents/tarea2joe/.env)",
+      "Bash(cmd //c \"xcopy /E /H /Y /I C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe_setup C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe\")",
+      "Bash(cmd //c \"robocopy C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe_setup C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe /E /NFL /NDL /NJH /NJS\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(cmd //c \"composer require inertiajs/inertia-laravel\")",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && php artisan inertia:middleware\")",
+      "Bash(npm install:*)",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && php artisan make:model Post -m\")",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && php artisan make:controller PostController --resource\")",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && php artisan migrate --force\")",
+      "Bash(npm run:*)",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && npm run build\")",
+      "Bash(ls /c/Users/Leo/Documents/tarea2joe/node_modules/.bin/vite*)",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && npm install\")",
+      "Bash(cmd //c \"cd /d C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe && npm install --legacy-peer-deps\")",
+      "Bash(cmd //c \"netstat -ano | findstr :8000\")",
+      "Bash(cmd //c \"netstat -ano | findstr LISTENING | findstr :80\")",
+      "Bash(cmd //c \"if exist C:\\\\laragon\\\\www echo FOUND_C && if exist D:\\\\laragon\\\\www echo FOUND_D\")",
+      "Bash(cmd //c \"mklink /D C:\\\\laragon\\\\www\\\\tarea2joe C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe\\\\public\")",
+      "Bash(cmd //c \"rmdir C:\\\\laragon\\\\www\\\\tarea2joe\")",
+      "Bash(cmd //c \"mklink /D C:\\\\laragon\\\\www\\\\tarea2joe C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe\")",
+      "Bash(cmd //c \"netstat -ano | findstr LISTENING\")",
+      "Bash(cmd //c \"type C:\\\\Windows\\\\System32\\\\drivers\\\\etc\\\\hosts\")",
+      "Bash(cmd //c \"mklink /D C:\\\\Users\\\\Leo\\\\Herd\\\\tarea2joe C:\\\\Users\\\\Leo\\\\Documents\\\\tarea2joe\")"
+    ]
+  }
+}
